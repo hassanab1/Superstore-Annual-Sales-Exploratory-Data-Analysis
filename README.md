@@ -81,7 +81,7 @@ Compared sales and profit metrics across different regions to identify the stron
 
 ## 📦 Dataset
 
-- **Source:** [Github - yajasarora/Superstore Annual Sales Dataset] (https://github.com/yajasarora/Superstore-Sales-Analysis-with-Tableau/blob/5f70a9c5a7911250f855b5cc0ea79141e674a98d/Superstore%20sales%20dataset.csv)
+- **Source:** [Github - yajasarora/Superstore Annual Sales Dataset](https://github.com/yajasarora/Superstore-Sales-Analysis-with-Tableau/blob/5f70a9c5a7911250f855b5cc0ea79141e674a98d/Superstore%20sales%20dataset.csv)
 - Contains order-level data with fields like order date, region, category, sales, profit, and discount.
 
 ---
